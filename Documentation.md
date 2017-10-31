@@ -2,7 +2,7 @@
 
 The DiscordPal's Documentation, Here Is How To Use The Bot:
 
-+ ##**__Below Are The Config. Configure With /settings__**##
++ **__Below Are The Config. Configure With /settings__**
 
 + The Default Prefix Is **/**
 + All Settings Are Configurible
